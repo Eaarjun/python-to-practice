@@ -15,24 +15,26 @@ employee_details_list = []
 
 num_employees = int(input("Enter the number of employees: "))
 
-for i in range(num_employees):
-      def employee_details():
-    # Take input from the user
-        name = input("Enter employee name: ")
-        age = input("Enter employee age: ")
-        department = input("Enter employee department: ")
-        position = input("Enter employee position: ")
-        
-        # storing details in a dictionary
-        employee_dict = {
-            "Name":name,
-            "Age":age,
-            "Department":department,
-            "Position":position
-        }
-
-        employee_details_list.append(employee_dict)
+def employee_details():
+# Take input from the user
+    name = input("Enter employee name: ")
+    age = input("Enter employee age: ")
+    department = input("Enter employee department: ")
+    position = input("Enter employee position: ")
     
+    # storing details in a dictionary
+    employee_dict = {
+    "Name":name,
+   "Age":age,
+   "Department":department,
+   "Position":position
+    }     
+  
+  
+   
+    employee_details_list.append(employee_dict)
+
+for i in range(num_employees):    
     # Call the function
       employee_details()
 
